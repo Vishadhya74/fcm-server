@@ -1,7 +1,6 @@
 {
   "name": "fcm-server",
   "version": "1.0.0",
-  "description": "FCM Notification Server",
   "main": "send.js",
   "scripts": {
     "start": "node send.js"
